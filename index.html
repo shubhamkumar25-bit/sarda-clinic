@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>सारदा स्पेशलिटी क्लिनिक</title>
+<meta name="claude:search" content="Clinic website in Hindi, English and Marathi. Shows OPD timings with a live open or closed sign, a body map for joint pain, Ayurveda, homoeopathy and general OPD, two doctor profiles and an appointment form. Teal and turmeric yellow, drawn like a painted Indian clinic wall.">
+<meta name="description" content="जोड़ों का दर्द, आयुर्वेद, होम्योपैथी और सामान्य OPD। Sarda Speciality Clinic: joint pain, Ayurveda, homoeopathy and general OPD.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='24' fill='%230b5d66'/%3E%3Cpath d='M24 40V20' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M24 25C12 25 9 17 9 10c9 0 15 5 15 15Z' fill='%23f6b92b'/%3E%3Cpath d='M24 31c11 0 15-7 15-15-9 0-15 5-15 15Z' fill='%23fff'/%3E%3C/svg%3E">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;600&display=swap"><link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#book" data-i="book">अपॉइंटमेंट लें</a>
+<p id="notice" class="notice" hidden></p>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#0b5d66"/><path d="M24 40V20" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M24 25C12 25 9 17 9 10c9 0 15 5 15 15Z" fill="#f6b92b"/><path d="M24 31c11 0 15-7 15-15-9 0-15 5-15 15Z" fill="#fff"/></svg>
+      <span data-c="name">सारदा स्पेशलिटी क्लिनिक</span>
+    </a>
+    <nav aria-label="Menu">
+      <a href="#joints" data-i="navJoints">जोड़ों का दर्द</a><a href="#care" data-i="navCare">इलाज</a><a href="#doctors" data-i="navDoc">डॉक्टर</a><a href="#contact" data-i="navContact">संपर्क</a>
+    </nav>
+    <div class="lang" role="group" aria-label="भाषा / Language">
+      <button type="button" data-lang="hi">हिंदी</button><button type="button" data-lang="mr">मराठी</button><button type="button" data-lang="en">English</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="pitch">
+      <h1 data-i="h1">जोड़ों के दर्द से सामान्य OPD तक, एक ही क्लिनिक में</h1>
+      <p data-i="lead">आयुर्वेदिक और होम्योपैथिक, दोनों डॉक्टर यहीं मिलते हैं। सुबह और शाम, दोनों समय OPD खुली रहती है।</p>
+      <p class="acts"><a class="btn" href="#book" data-i="book">अपॉइंटमेंट लें</a><a class="btn alt" data-tel="0" href="tel:+917276309196">7276309196</a></p>
+    </div>
+    <div class="board" aria-live="polite">
+      <i></i><i></i>
+      <h2 data-i="opdTime">OPD का समय</h2>
+      <dl>
+        <div><dt data-i="morning">सुबह</dt><dd id="hM">9:00 – 12:00</dd></div>
+        <div><dt data-i="evening">शाम</dt><dd id="hE">3:00 – 9:00</dd></div>
+      </dl>
+      <p id="status" class="status"></p>
+    </div>
+    <svg class="scene" viewBox="0 0 640 430" role="img" aria-labelledby="sceneT"><title id="sceneT">डॉक्टर मरीज़ का घुटना देख रहे हैं</title>
+      <!-- window -->
+      <g><rect x="60" y="26" width="150" height="130" rx="4" fill="#fff"/><rect x="70" y="36" width="130" height="110" fill="#a9dbe0"/><path d="M70 146v-34c18-22 36-20 52-4 20-30 52-30 78-6v44Z" fill="#4f9d6b"/><circle cx="172" cy="62" r="13" fill="#f6b92b"/><path d="M135 36v110M70 88h130" stroke="#fff" stroke-width="7"/><rect x="50" y="154" width="170" height="11" rx="3" fill="#fff"/></g>
+      <!-- shelf with jars -->
+      <g><rect x="396" y="124" width="214" height="10" rx="2" fill="#8a5a34"/>
+      <g><rect x="412" y="82" width="34" height="42" rx="6" fill="#c63a2c"/><rect x="409" y="73" width="40" height="12" rx="4" fill="#7a2119"/><rect x="417" y="95" width="24" height="15" fill="#fff"/></g>
+      <g><rect x="458" y="70" width="30" height="54" rx="6" fill="#f6b92b"/><rect x="455" y="61" width="36" height="12" rx="4" fill="#b67e09"/><rect x="462" y="88" width="22" height="17" fill="#fff"/></g>
+      <g><rect x="502" y="92" width="16" height="32" rx="4" fill="#7b4a22"/><rect x="504" y="84" width="12" height="9" fill="#fff"/><rect x="523" y="92" width="16" height="32" rx="4" fill="#7b4a22"/><rect x="525" y="84" width="12" height="9" fill="#fff"/><rect x="544" y="92" width="16" height="32" rx="4" fill="#7b4a22"/><rect x="546" y="84" width="12" height="9" fill="#fff"/></g>
+      <path d="M572 100h28c0 15-5 24-14 24s-14-9-14-24Z" fill="#6f7f80"/><path d="m588 103 14-27" stroke="#4c5a5b" stroke-width="6" stroke-linecap="round"/></g>
+      <!-- tulsi -->
+      <g><path d="M36 344h64l-9 66H45Z" fill="#c9693c"/><rect x="30" y="334" width="76" height="15" rx="4" fill="#dd7d4d"/><path d="M68 334V236M68 306c-24 0-32-12-33-26 19 0 31 9 33 26ZM68 292c24 0 32-12 33-26-19 0-31 9-33 26ZM68 268c-20 0-27-10-28-23 16 0 26 8 28 23ZM68 254c20 0 27-10 28-23-16 0-26 8-28 23ZM68 240c-9-8-9-20 0-31 9 11 9 23 0 31Z" fill="#6fbf73" stroke="#2f7d4a" stroke-width="2.5"/></g>
+      <!-- couch -->
+      <g><rect x="150" y="288" width="196" height="26" rx="10" fill="#f6b92b"/><rect x="158" y="312" width="180" height="12" fill="#b67e09"/><path d="M174 324v86M322 324v86" stroke="#e7eeec" stroke-width="9"/></g>
+      <!-- patient: elderly woman in sari -->
+      <g><path d="M206 292c-6-44-4-84 26-96 34-8 54 14 56 48l3 48Z" fill="#c63a2c"/><path d="M212 292c14-34 34-60 62-86l16 20c-18 18-32 40-38 66Z" fill="#f0ddc4"/>
+      <path d="M208 270h118c18 0 26 10 26 26v20h-40v-8H208Z" fill="#c63a2c"/><path d="M312 312h40l-3 74h-32Z" fill="#a62e22"/><path d="M314 384h34v8c14 2 22 8 22 16h-56Z" fill="#b87850"/><path d="M314 401h57v9h-57Z" fill="#5b3a22"/>
+      <path d="M270 222c22 12 40 30 52 50l-13 9c-14-15-30-27-49-35Z" fill="#b87850"/><path d="M262 212c16 2 30 12 38 24l-18 18c-8-7-18-12-28-14Z" fill="#8f251b"/><circle cx="318" cy="277" r="10" fill="#b87850"/>
+      <rect x="236" y="176" width="22" height="26" fill="#a86a44"/><circle cx="252" cy="156" r="31" fill="#b87850"/><path d="M221 160c-6-32 12-46 34-44 18 1 28 11 29 24-22 0-34-4-42-10-4 18-10 26-21 30Z" fill="#d9dcda"/><circle cx="216" cy="158" r="14" fill="#d9dcda"/><circle cx="277" cy="141" r="3.4" fill="#c63a2c"/><path d="M262 153h7" stroke="#3b2416" stroke-width="3" stroke-linecap="round"/><path d="M261 172c5 3 10 3 14 0" stroke="#3b2416" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="238" cy="172" r="3.5" fill="#f6b92b"/></g>
+      <!-- pain rings -->
+      <g fill="none" stroke="#fff" stroke-width="3.5" class="pulse"><circle cx="338" cy="296" r="26"/><circle cx="338" cy="296" r="38" opacity=".5"/></g>
+      <!-- doctor on stool -->
+      <g><rect x="436" y="338" width="84" height="14" rx="6" fill="#2b3f42"/><path d="M478 352v50M448 408h60" stroke="#2b3f42" stroke-width="8" stroke-linecap="round"/>
+      <path d="M496 340H424c-16 0-24 8-25 22l-4 32h28l4-26h56c20 0 30-14 28-32Z" fill="#26454b"/><path d="M392 392h32v17h-46c0-10 5-15 14-17Z" fill="#1b2527"/>
+      <path d="M436 342c-6-40-8-84 6-108 12-18 56-20 68 4 12 28 12 70 8 112Z" fill="#fff"/><path d="M452 224h30l-10 40Z" fill="#8cc9cf"/>
+      <path d="M470 240c-20 22-46 38-78 46l4 17c44-8 80-28 102-54Z" fill="#edf4f3" stroke="#c9d8d6" stroke-width="2"/><path d="M394 285c-14-1-28 2-40 9l3 9c14 1 28 1 41-2Z" fill="#a5673f"/>
+      <path d="M450 228c-6 24-2 40 12 46M486 226c4 20-4 38-18 48" fill="none" stroke="#26454b" stroke-width="4"/><circle cx="465" cy="277" r="7" fill="#26454b"/>
+      <rect x="456" y="200" width="24" height="30" fill="#945a36"/><circle cx="464" cy="178" r="31" fill="#a5673f"/><path d="M434 166c2-28 24-36 42-30 20 6 26 26 18 52l-10 2c0-14-4-22-12-28-12 6-26 8-38 4Z" fill="#1f1713"/><circle cx="447" cy="178" r="8" fill="none" stroke="#1f1713" stroke-width="2.6"/><path d="M455 177l24-4" stroke="#1f1713" stroke-width="2.6"/><circle cx="447" cy="178" r="2.4" fill="#1f1713"/><path d="M441 195c4 3 8 3 12 1" stroke="#1f1713" stroke-width="2.6" fill="none" stroke-linecap="round"/></g>
+    </svg>
+  </div>
+</section>
+
+<section id="joints" class="wrap joints">
+  <div>
+    <h2 data-i="jT">दर्द कहाँ है? शरीर पर छूकर बताएँ</h2>
+    <p data-i="jP">जगह चुनें। देखें कि आने से पहले क्या नोट करना है, और उसी शिकायत के साथ अपॉइंटमेंट लें।</p>
+    <div id="chips" class="chips"></div>
+    <div id="jInfo" class="jinfo" aria-live="polite"></div>
+  </div>
+  <svg id="body" viewBox="0 0 260 520" aria-hidden="true">
+    <ellipse cx="130" cy="508" rx="78" ry="9" fill="#cfe3df"/>
+    <g fill="#0b5d66"><circle cx="130" cy="48" r="34"/><rect x="117" y="76" width="26" height="30"/><path d="M82 102h96c18 0 27 12 28 30l12 118c1 16-20 18-23 3l-15-88-4 92H84l-4-92-15 88c-3 15-24 13-23-3l12-118c1-18 10-30 28-30Z"/><path d="M84 250h92l-8 232c-1 14-28 14-29 0l-7-168h-4l-7 168c-1 14-28 14-29 0Z"/><path d="M92 486h30v18H78c0-10 5-16 14-18ZM138 486h30c9 2 14 8 14 18h-44Z"/></g>
+    <g id="dots"></g>
+  </svg>
+</section>
+
+<section id="care" class="care">
+  <div class="wrap">
+    <h2 data-i="cT">यहाँ किसके लिए आ सकते हैं</h2>
+    <div class="cares">
+      <article class="big"><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M78 0h44l-4 52c14 6 18 20 8 30l-10 6 6 62H80l4-62-10-6c-10-10-6-24 8-30Z" fill="#fff"/><path d="M76 70c14 8 34 8 48 0" stroke="#c63a2c" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M52 52 38 44M48 72H32M52 92l-14 8M148 52l14-8M152 72h16M148 92l14 8" stroke="#c63a2c" stroke-width="6" stroke-linecap="round"/></svg>
+        <div><h3 data-i="c1">जोड़ों का दर्द</h3><p data-i="c1p">घुटना, कमर, गर्दन, कंधा और एड़ी का दर्द। जाँच के बाद डॉक्टर इलाज, व्यायाम और परहेज़ समझाते हैं।</p></div></article>
+      <article><svg viewBox="0 0 120 90" aria-hidden="true"><path d="M22 40h76c0 28-16 46-38 46S22 68 22 40Z" fill="#8a5a34"/><rect x="16" y="33" width="88" height="11" rx="5" fill="#a87343"/><path d="m64 34 26-32" stroke="#5d3a1e" stroke-width="9" stroke-linecap="round"/><path d="M44 33C28 30 24 18 25 6c14 2 22 11 19 27Z" fill="#4f9d6b"/></svg><h3 data-i="c2">आयुर्वेदिक इलाज</h3><p data-i="c2p">BAMS डॉक्टर से परामर्श, दवा और दिनचर्या की सलाह।</p></article>
+      <article><svg viewBox="0 0 120 90" aria-hidden="true"><rect x="22" y="22" width="30" height="64" rx="7" fill="#7b4a22"/><rect x="27" y="8" width="20" height="15" rx="3" fill="#12292c"/><rect x="26" y="42" width="22" height="24" fill="#fff"/><g fill="#fff" stroke="#9fb9b6" stroke-width="2"><circle cx="70" cy="80" r="6"/><circle cx="84" cy="80" r="6"/><circle cx="98" cy="80" r="6"/><circle cx="77" cy="68" r="6"/><circle cx="91" cy="68" r="6"/><circle cx="84" cy="56" r="6"/></g></svg><h3 data-i="c3">होम्योपैथी</h3><p data-i="c3p">BHMS डॉक्टर से पूरी केस हिस्ट्री के साथ परामर्श।</p></article>
+      <article><svg viewBox="0 0 120 90" aria-hidden="true"><path d="M30 6v24c0 30 36 30 36 0V6M48 52v10c0 26 44 24 44-4" fill="none" stroke="#12292c" stroke-width="7" stroke-linecap="round"/><circle cx="92" cy="46" r="12" fill="#c63a2c"/><circle cx="92" cy="46" r="5" fill="#fff"/></svg><h3 data-i="c4">सामान्य OPD</h3><p data-i="c4p">बुखार, सर्दी-खाँसी, पेट की तकलीफ़ और रोज़ की दूसरी बीमारियाँ।</p></article>
+    </div>
+    <p class="warn" data-i="emerg">सीने में दर्द, साँस की तकलीफ़, बेहोशी या बड़ी चोट में इंतज़ार न करें: 108 पर कॉल करें।</p>
+  </div>
+</section>
+
+<section id="doctors" class="wrap"><h2 data-i="dT">आपके डॉक्टर</h2><div id="docs" class="docs"></div></section>
+
+<section class="visit"><div class="wrap">
+  <h2 data-i="vT">क्लिनिक में क्या होता है</h2>
+  <ol>
+    <li><b data-i="v1">टोकन</b><span data-i="v1p">पहुँचते ही नाम लिखा जाता है और नंबर मिलता है।</span></li>
+    <li><b data-i="v2">जाँच</b><span data-i="v2p">डॉक्टर तकलीफ़ सुनते हैं और पुरानी रिपोर्ट देखते हैं।</span></li>
+    <li><b data-i="v3">पर्ची और रसीद</b><span data-i="v3p">छपी हुई दवा की पर्ची और रसीद, हिंदी, मराठी या अंग्रेज़ी में।</span></li>
+    <li><b data-i="v4">अगली बार</b><span data-i="v4p">आपका रिकॉर्ड सँभाला रहता है, सब कुछ दोबारा बताना नहीं पड़ता।</span></li>
+  </ol>
+</div></section>
+
+<section id="gallery" class="wrap" hidden><h2 data-i="gT">क्लिनिक की तस्वीरें</h2><div id="pics" class="pics" tabindex="0"></div></section>
+
+<section id="book" class="book"><div class="wrap book-grid">
+  <div><h2 data-i="bT">अपॉइंटमेंट लें</h2><p data-i="bP">फ़ॉर्म भरें, क्लिनिक से फ़ोन करके समय पक्का किया जाएगा। बिना अपॉइंटमेंट भी OPD के समय आ सकते हैं।</p>
+    <h3 data-i="bring">साथ लाएँ</h3><ul><li data-i="br1">पुरानी पर्ची और रिपोर्ट, X-ray</li><li data-i="br2">जो दवाएँ अभी चल रही हैं</li><li data-i="br3">किसी दवा से एलर्जी हो तो उसका नाम</li></ul></div>
+  <form id="form" novalidate>
+    <label><span data-i="fName">मरीज़ का नाम</span><input id="f-name" name="name" autocomplete="name" maxlength="80" required></label>
+    <label><span data-i="fMob">मोबाइल नंबर</span><input id="f-mobile" name="mobile" inputmode="numeric" autocomplete="tel-national" maxlength="10" required></label>
+    <label><span data-i="fDoc">डॉक्टर</span><select id="f-doctor" name="doctor"></select></label>
+    <label><span data-i="fDate">तारीख़</span><input id="f-date" name="date" type="date" required></label>
+    <fieldset><legend data-i="fSes">समय</legend><label><input id="f-m" type="radio" name="session" value="morning"><span data-i="morning">सुबह</span></label><label><input id="f-e" type="radio" name="session" value="evening" checked><span data-i="evening">शाम</span></label></fieldset>
+    <label class="full"><span data-i="fProb">तकलीफ़</span><textarea id="f-problem" name="problem" rows="3" maxlength="500"></textarea></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="full small" data-i="consent">आपकी जानकारी सिर्फ़ अपॉइंटमेंट और इलाज के लिए इस्तेमाल होगी।</p>
+    <button class="btn full" data-i="book">अपॉइंटमेंट लें</button>
+    <div id="msg" class="full" role="status"></div>
+  </form>
+</div></section>
+
+<section class="wrap faq"><h2 data-i="qT">आम सवाल</h2>
+  <details><summary data-i="q1">क्या बिना अपॉइंटमेंट आ सकते हैं?</summary><p data-i="a1">हाँ, OPD के समय सीधे आ सकते हैं। अपॉइंटमेंट से क्लिनिक को पहले से पता रहता है।</p></details>
+  <details><summary data-i="q2">किस डॉक्टर को दिखाएँ?</summary><p data-i="a2">आयुर्वेदिक इलाज के लिए डॉ. प्रशांत और होम्योपैथी के लिए डॉ. रानी। तय न हो तो फ़ॉर्म में "कोई भी" चुनें।</p></details>
+  <details><summary data-i="q3">चल रही दवा बंद करके आना है?</summary><p data-i="a3">नहीं। शुगर, BP या कोई भी चालू दवा अपने आप बंद न करें। दवा साथ लाएँ और डॉक्टर से पूछें।</p></details>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap foot">
+  <div><h2 data-c="name">सारदा स्पेशलिटी क्लिनिक</h2><p id="addr"></p><p id="reg"></p></div>
+  <div><h3 data-i="call">फ़ोन करें</h3><div id="phones"></div></div>
+  <div><h3 data-i="opdTime">OPD का समय</h3><p id="hoursF"></p><p><a id="wa" href="#">WhatsApp</a></p></div>
+</div></footer>
+<div class="dock"><a data-tel="0" id="dockCall" href="tel:+917276309196" data-i="call">फ़ोन करें</a><a href="#book" data-i="book">अपॉइंटमेंट लें</a></div>
+<script type="module" src="site.js"></script>
+</body></html>
